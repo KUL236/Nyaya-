@@ -1,0 +1,11 @@
+{
+  "name": "Nyaya AI Legal Document Analyzer",
+  "short_name": "Nyaya AI",
+  "description": "Hindi and English OCR, legal document analysis, and voice-enabled document chat.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050510",
+  "theme_color": "#6366f1",
+  "lang": "en-IN",
+  "categories": ["legal", "productivity", "utilities"]
+}

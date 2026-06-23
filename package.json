@@ -1,0 +1,14 @@
+{
+  "name": "nyaya-ai",
+  "version": "1.0.0",
+  "description": "AI-Powered Legal Document Analyzer for Indian Users",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && npm run dev"
+  },
+  "keywords": ["legal", "AI", "India", "IPC", "CrPC", "document-analyzer"],
+  "author": "Nyaya AI Team",
+  "license": "MIT"
+}
